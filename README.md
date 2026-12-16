@@ -57,6 +57,9 @@ For saves of Need for Speed: Underground 2 there is a separate editor: [nfsu2.di
 ## Not Supported
 PS2, Xbox and GameCube saves, Most Wanted (2012), and Challenge Series progress. Police and traffic cars can't be added: the game has no garage data for them.
 
+## Install or Use Offline
+Open [nfsmw.divon.eu](https://nfsmw.divon.eu/) in Chrome or Edge and press the install icon in the address bar, on a phone choose Install or Add to Home Screen. After the first visit it also works without internet.
+
 ## Running Locally
 Clone this repository and serve the folder with any static server, for example `python -m http.server 8000`, then open `http://localhost:8000`. `index.html` also opens straight from disk, but the demo save and the links to the guides need a server.
 
