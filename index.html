@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NFS Most Wanted Save Editor Online (NFSMW 2005)</title>
+  <meta name="description" content="Free NFSMW save editor for the 2005 game, right in your browser. Set cash and bounty, jump to any Blacklist rank, add cars and Junkman parts. PC and MW Revived." />
+  <link rel="canonical" href="https://nfsmw.divon.eu/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#0f1012" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nfsmw.divon.eu/" />
+  <meta property="og:title" content="NFS Most Wanted Save Editor Online (NFSMW 2005)" />
+  <meta property="og:description" content="Add cars, cash, bounty, Blacklist rank, shop unlocks and Junkman parts. PC saves and Most Wanted Revived backups, right in the browser." />
+  <meta property="og:site_name" content="NFS Most Wanted Save Editor" />
+  <meta property="og:image" content="https://nfsmw.divon.eu/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=8753cb2a" />
+  <script>
+    try { const t = localStorage.getItem('nfsmw-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "NFS Most Wanted Save Editor",
+    "alternateName": ["NFSMW Save Editor", "NFS MW 2005 Save Editor"],
+    "url": "https://nfsmw.divon.eu/",
+    "image": "https://nfsmw.divon.eu/assets/og-image.png",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Any (web browser)",
+    "softwareVersion": "1.0",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "Online save editor for Need for Speed: Most Wanted (2005): cars, cash, bounty, Blacklist rank, shop unlocks and Junkman parts. Supports PC saves and Most Wanted Revived backups.",
+    "publisher": { "@type": "Organization", "name": "divon.eu", "url": "https://divon.eu/" }
+  }
+  </script>
+  <script defer src="https://e.divon.eu/s.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-main">
+        <details class="games" id="games">
+          <summary aria-label="Choose a game" title="Choose a game" data-track="Choose a game"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" /></svg><span class="brand-badge" aria-hidden="true">MW</span></summary>
+          <div class="games-menu">
+            <span class="game" aria-current="page"><i class="brand-badge" aria-hidden="true">MW</i><span><b>Most Wanted</b><small>You are here</small></span></span>
+            <a class="game" href="https://nfsu2.divon.eu/"><i class="brand-badge u2" aria-hidden="true">U2</i><span><b>Underground 2</b><small>Open the NFSU2 save editor</small></span></a>
+          </div>
+        </details>
+        <div class="brand-text">
+          <h1>NFS Most Wanted Save Editor</h1>
+          <p class="subtitle">Need for Speed: Most Wanted, 2005</p>
+        </div>
+      </div>
+      <div class="brand-links">
+        <a class="pill blue" href="https://nfsmw.divon.eu/" title="The online version of this editor"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" /><path d="M1.8 8h12.4M8 1.8c4 4 4 8.4 0 12.4M8 1.8c-4 4-4 8.4 0 12.4" /></svg>nfsmw.divon.eu</a>
+        <a class="pill violet" href="https://github.com/Starladdey/nfsmw-save-editor" target="_blank" rel="noopener" title="Source code on GitHub"><svg class="ico solid" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>GitHub</a>
+        <a class="pill amber" href="mailto:info@divon.eu?subject=NFSMW%20save%20editor" data-feedback title="Missing a feature or found a bug? Write to the author"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 11.5C4 10.5 3.5 9 3.5 7a4.5 4.5 0 0 1 9 0c0 2-.5 3.5-2 4.5zM6 14.2h4" /></svg>Ideas?</a>
+      </div>
+    </div>
+
+    <div class="topbar-load">
+      <label class="drop-zone" id="drop" tabindex="0">
+        <input type="file" id="fileInput" hidden />
+        <svg class="ico folder" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3.5h4.5l1.5 2h7v7.5h-13z" /></svg>
+        <span class="drop-labels">
+          <strong id="dropMain">Drop NFSMW save file or .ZIP archive</strong>
+          <small id="dropSub">Supports PC career saves and Most Wanted Revived .zip archives</small>
+        </span>
+      </label>
+      <select id="profileSelect" hidden aria-label="Profile in this backup"></select>
+    </div>
+
+    <div class="topbar-status">
+      <div class="path-helper" title="Where the PC game keeps its saves">
+        <span class="path-label">Save path</span>
+        <code id="savePath">%USERPROFILE%\Documents\NFS Most Wanted</code>
+        <button type="button" class="btn btn-secondary btn-xs" id="copyPathBtn" title="Copy the folder for Explorer or Win+R">Copy path</button>
+      </div>
+      <span class="integrity-pill" id="integrity" role="status" title="Checksums the game verifies when it loads a save">No file</span>
+      <label class="backup-toggle" title="Also download an untouched copy of the file you opened"><input type="checkbox" id="bakToggle" /> Auto .bak</label>
+    </div>
+
+    <div class="top-actions">
+      <button type="button" class="btn btn-amber-outline" id="demoBtn" title="Open a sample save (start of the Blacklist) to try everything">Try demo</button>
+      <button type="button" class="btn btn-ghost" id="undoBtn" disabled title="Undo the last change (Ctrl+Z)"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2.5 2.5 6 6 9.5M3 6h6.5a4 4 0 0 1 0 8H6" /></svg>Undo</button>
+      <button type="button" class="btn btn-primary" id="downloadBtn" disabled>Download save</button>
+      <button type="button" class="btn btn-ghost" id="resetBtn" disabled title="Back to the file as it was opened">Reset</button>
+      <button type="button" class="btn btn-ghost" id="themeBtn" title="Switch dark and light theme">Light</button>
+    </div>
+  </header>
+
+  <main class="dashboard-grid" id="board" data-empty="true">
+    <div class="panel-col col-list">
+      <section class="sheet" aria-labelledby="blTitle">
+        <div class="sheet-head"><div class="named"><button type="button" class="tip" data-track="Hint: Blacklist" aria-label="What is this?" data-tip="Click a rival to move your career to that rank. Everyone below counts as beaten: races, milestones, cars and shop parts. &quot;Meet requirements&quot; lets you call out the current rival right away, &quot;Skip&quot; moves you past them."></button><h2 id="blTitle">Blacklist</h2></div><span>Pick a name <br>to jump there</span></div>
+        <p class="sheet-wait" id="blWait" hidden>Finish the prologue in the game and save, then the Blacklist opens here.</p>
+        <ol class="ladder" id="ladder" aria-label="Blacklist ranks"></ol>
+      </section>
+
+      <section class="card flex-fill" aria-labelledby="packTitle">
+        <div class="card-header"><div class="named"><button type="button" class="tip" data-track="Hint: Ready-made packs" aria-label="What is this?" data-tip="Click a pack to apply it. Open shop: every part and at least $1M. Maxed garage: top upgrades and Junkman parts on all your cars. Clean record: no strikes, impound or unpaid fines. Quick Race: every event open. Your Blacklist rank stays the same."></button><h2 id="packTitle">Ready-made packs</h2></div><span class="mode-pill green">Keeps story</span></div>
+        <div class="card-body spread">
+          <div class="tile-grid" id="packList"></div>
+          <button type="button" class="btn btn-amber-outline btn-block" data-act="allpacks">Apply all four</button>
+        </div>
+      </section>
+    </div>
+
+    <section class="finish" aria-labelledby="finishTitle">
+      <div class="named"><button type="button" class="tip" data-track="Hint: Finish the career" aria-label="What is this?" data-tip="Beats rivals #15 to #2, meets the requirements for Razor, opens the whole shop and Quick Race, and gives you at least $1M. Your cars stay as they are. The last race is left to you, because a save with it marked as won hangs on loading."></button><h2 id="finishTitle">Finish the career</h2></div>
+      <p>Beats #15 to #2 and opens every part and car. The final race with Razor is yours.</p>
+      <button type="button" class="btn" data-act="razor">Apply 100% Career</button>
+    </section>
+
+    <div class="panel-col col-center">
+      <section class="card full-height" aria-labelledby="garageTitle">
+        <div class="card-header garage-header">
+          <div><div class="named"><button type="button" class="tip" data-track="Hint: Career garage" aria-label="What is this?" data-tip="Your career cars. Open one to change its upgrades, look, tuning and police record. Export .json saves a car as a file, Import .json adds such a car to this garage."></button><h2 id="garageTitle">Career garage</h2></div><span class="subtitle">Upgrades, looks, tuning and police record of every car</span></div>
+          <div class="header-actions">
+            <span class="mode-pill amber" id="garageCount"></span>
+            <button type="button" class="btn btn-primary btn-sm" id="addCarBtn">Add a car</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="importCarBtn">Import .json</button>
+            <input type="file" id="carJsonInput" accept=".json,application/json" hidden />
+          </div>
+        </div>
+        <div class="garage-scroll">
+          <p class="note warn-note" id="garageWarn" hidden></p>
+          <div class="car-list" id="carList"></div>
+          <section class="ready" aria-labelledby="readyTitle">
+            <div class="ready-head"><div class="named"><button type="button" class="tip" data-track="Hint: Get in and drive" aria-label="What is this?" data-tip="Adds the car to your garage with top upgrades and Junkman parts and makes it your current car. The game lets you drive the current car even if its model is still locked."></button><h3 id="readyTitle">Get in and drive</h3></div><span class="note">One click: the car, top upgrades, Junkman and you behind the wheel. Works at any rank.</span></div>
+            <div class="tile-grid four" id="readyList"></div>
+          </section>
+          <details class="fold" id="racePanel">
+            <summary><button type="button" class="tip" data-track="Hint: Single races and challenges" aria-label="What is this?" data-tip="Mark single races, milestones and speed traps as done, one by one, for any rank you have reached."></button><span>Single races and challenges</span><small id="raceSummary"></small></summary>
+            <div class="fold-body">
+              <label class="field rank-pick"><span>Blacklist rank</span><select id="rankPick"></select></label>
+              <div id="raceList"></div>
+            </div>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <div class="panel-col col-profile">
+      <section class="card" aria-labelledby="careerTitle">
+        <div class="card-header"><div class="named"><button type="button" class="tip" data-track="Hint: Profile and bank" aria-label="What is this?" data-tip="Your name in the game, cash and total bounty. Every Blacklist rival asks for a certain bounty, Razor for 10 million."></button><h2 id="careerTitle">Profile and bank</h2></div></div>
+        <div class="card-body">
+          <div class="field-group">
+            <div class="field-label-row"><label for="aliasInput">Profile name (max 7 characters)</label><span class="mono-hint" id="aliasCount"></span></div>
+            <div class="input-row"><input type="text" id="aliasInput" maxlength="7" autocomplete="off" spellcheck="false" /><button type="button" class="btn btn-secondary" data-act="alias">Apply</button></div>
+          </div>
+          <hr class="divider" />
+          <div class="field-group">
+            <div class="field-label-row"><label for="cashInput">Cash ($)</label><span class="mono-hint" id="cashHint"></span></div>
+            <div class="input-row"><input type="number" id="cashInput" min="0" max="999999999" step="1000" /><button type="button" class="btn btn-secondary" data-act="cash">Set</button></div>
+            <div class="quick-btn-grid">
+              <button type="button" class="btn btn-chip" data-cash="+10000">+$10K</button>
+              <button type="button" class="btn btn-chip" data-cash="+100000">+$100K</button>
+              <button type="button" class="btn btn-chip" data-cash="+1000000">+$1M</button>
+              <button type="button" class="btn btn-chip accent" data-cash="999999999">Max</button>
+            </div>
+          </div>
+          <hr class="divider" />
+          <div class="field-group">
+            <div class="field-label-row"><label for="bountyInput">Total bounty</label><span class="mono-hint" id="bountyHint"></span></div>
+            <div class="input-row"><input type="number" id="bountyInput" min="0" max="2000000000" step="1000" /><button type="button" class="btn btn-secondary" data-act="bounty">Set</button></div>
+            <div class="quick-btn-grid two">
+              <button type="button" class="btn btn-chip" data-bounty="rival">Enough for rival</button>
+              <button type="button" class="btn btn-chip accent" data-bounty="10000000">10M (Razor)</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card flex-fill" aria-labelledby="ovTitle">
+        <div class="card-header"><div class="named"><button type="button" class="tip" data-track="Hint: Save overview" aria-label="What is this?" data-tip="What is in this save right now. Below you can save the whole career as a file and import it into another profile."></button><h2 id="ovTitle">Save overview</h2></div></div>
+        <div class="card-body overview-body">
+          <div id="overview"></div>
+          <div class="field-group">
+            <div class="field-label-row"><label>Whole career as .json</label></div>
+            <div class="input-row">
+              <button type="button" class="btn btn-secondary btn-sm grow" data-act="exportcareer">Export</button>
+              <button type="button" class="btn btn-secondary btn-sm grow" id="importCareerBtn">Import</button>
+            </div>
+            <p class="note">Moves progress, money and cars to another profile.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="empty-veil" id="emptyVeil"><span class="up-arrow" aria-hidden="true">&uarr;</span>Drop a save above, or <button type="button" id="demoBtn2">try the demo</button>. New here? <a href="#guide">How to use it</a></div>
+  </main>
+
+  <footer class="bar">
+    <p><b>Unofficial fan project.</b> Created by <a href="https://github.com/Starladdey" target="_blank" rel="noopener">Starladdey (cybergod_)</a>. Not affiliated with Electronic Arts, the owner of the Need for Speed trademark.</p>
+    <nav class="foot-links" aria-label="Links"><span class="pill green">Saves stay on your computer</span><a class="pill blue" href="/guides/">Guides</a><a class="pill amber" href="mailto:info@divon.eu?subject=NFSMW%20save%20editor" data-feedback>Ideas? Write to me</a><a class="pill divon-pill" href="https://divon.eu/" target="_blank" rel="noopener">
+      <svg viewBox="-71.5 -116.5 143 216" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M38.5 -100A16.5 16.5 0 0 1 71.5 -100V83A16.5 16.5 0 0 1 38.5 83V81.915A14 14 0 0 0 20.488 68.502A71.5 71.5 0 1 1 20.488 -68.502A14 14 0 0 0 38.5 -81.915ZM-38.5 0A38.5 38.5 0 1 0 38.5 0A38.5 38.5 0 1 0 -38.5 0Z"/></svg>
+      divon.eu
+    </a></nav>
+    <a class="pill blue bar-help" href="#guide">How to use and FAQ</a>
+  </footer>
+  </div>
+
+  <dialog class="picker" id="carDialog" aria-labelledby="pickerTitle">
+    <div class="picker-head">
+      <h2 id="pickerTitle">Add a car</h2>
+      <button type="button" class="btn btn-secondary btn-sm" id="pickerClose">Close</button>
+    </div>
+    <div class="picker-tools">
+      <input type="search" id="carSearch" placeholder="Search: M3, Razor, Black Edition..." aria-label="Search cars" />
+      <div class="chips" id="groupChips"></div>
+      <div class="picker-opts">
+        <label class="check"><input type="checkbox" id="optMax" /><span>Max upgrades and Junkman</span></label>
+        <label class="check"><input type="checkbox" id="optDrive" /><span>Drive it right away</span></label>
+      </div>
+    </div>
+    <div class="picker-list" id="pickerList"></div>
+  </dialog>
+
+  <dialog class="ask" id="saveDialog" aria-labelledby="saveDialogTitle">
+    <form id="saveForm">
+      <h2 id="saveDialogTitle">Ready to download</h2>
+      <div id="saveChanges" class="save-changes"></div>
+      <h3 class="ask-label">File</h3>
+      <div id="saveFiles" class="save-files"></div>
+      <div class="ask-btns"><button type="button" class="btn btn-ghost" id="saveCancel">Cancel</button><button type="submit" class="btn btn-primary" id="saveGo">Download</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="ask" id="careerDialog" aria-labelledby="careerDialogTitle">
+    <form id="careerForm">
+      <h2 id="careerDialogTitle">Import a career</h2>
+      <p id="careerFrom"></p>
+      <label class="check"><input type="checkbox" id="impProgress" checked /><span>Progress <small>rank, races, challenges, shop unlocks, markers</small></span></label>
+      <label class="check"><input type="checkbox" id="impMoney" checked /><span>Cash and bounty</span></label>
+      <label class="check"><input type="checkbox" id="impCars" checked /><span>Cars <small>replaces every career car</small></span></label>
+      <p class="note" id="careerInto"></p>
+      <div class="ask-btns"><button type="button" class="btn btn-ghost" id="careerCancel">Cancel</button><button type="submit" class="btn btn-primary">Import career</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="ask" id="feedbackDialog" aria-labelledby="feedbackTitle">
+    <form id="feedbackForm" novalidate>
+      <h2 id="feedbackTitle">Ideas? Found a bug?</h2>
+      <p>Tell me what is missing or what broke. Any language is fine. Your save is not attached.</p>
+      <label class="field"><span>Message</span><textarea id="feedbackText" rows="6" maxlength="3000"></textarea></label>
+      <label class="field"><span>Where to reply (optional)</span><input type="text" id="feedbackContact" maxlength="200" autocomplete="off" placeholder="Email, Discord, Telegram..." /></label>
+      <input type="text" id="feedbackHp" class="fb-extra" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <p class="note" id="feedbackStatus" role="status"></p>
+      <div class="ask-btns"><button type="button" class="btn btn-ghost" id="feedbackCancel">Cancel</button><button type="submit" class="btn btn-primary" id="feedbackSend">Send</button></div>
+    </form>
+  </dialog>
+
+  <section class="about" id="about">
+    <div class="intro">
+      <h2>Edit your NFSMW career in the browser</h2>
+      <p>A free save editor for Need for Speed: Most Wanted, the 2005 game. It opens PC saves (version 1.3) and backups from Most Wanted Revived, the browser version. There is nothing to install, and your save never leaves your computer.</p>
+      <dl>
+        <div><dt>Blacklist</dt><dd>Jump to any rank from #15 to Razor, or take the 100% career in one click.</dd></div>
+        <div><dt>77 cars</dt><dd>Regular, Blacklist rivals' and Black Edition cars, the M3 GTR too.</dd></div>
+        <div><dt>Cash and bounty</dt><dd>Type any amount, or take what your rival asks for.</dd></div>
+        <div><dt>Junkman parts</dt><dd>Every upgrade and Junkman part on a car in one click.</dd></div>
+        <div><dt>Paint, vinyls, body kits</dt><dd>Change the look and tuning of each career car.</dd></div>
+        <div><dt>Safe to load</dt><dd>Checksums are fixed, and you see every change before you download.</dd></div>
+      </dl>
+    </div>
+
+    <h2 id="guide">How to use it</h2>
+    <div class="cols">
+      <div>
+        <h3>Most Wanted Revived (browser)</h3>
+        <p>On <a href="https://nfsrevived.com/mw" rel="noopener" target="_blank">nfsrevived.com/mw</a> open Saves, then Profiles, and download a backup. Open the .zip here, make your changes and download the edited .zip. Restore it on the same Saves page.</p>
+      </div>
+      <div>
+        <h3>PC game</h3>
+        <p>Your save is <code>Documents\NFS Most Wanted\&lt;profile&gt;\&lt;profile&gt;</code>, a file with no extension. Close the game, open the file here, download the edited copy and put it back in the same folder. The file must have the same name as the folder, so if the browser adds (1), rename it back.</p>
+      </div>
+      <div>
+        <h3>Back up first</h3>
+        <p>Keep a copy of the original save, or tick Auto .bak. The editor fixes every checksum the game checks, but a copy costs nothing.</p>
+      </div>
+    </div>
+
+    <h2 id="guides">Guides</h2>
+    <div class="guide-tiles">
+      <a class="tile" href="/guides/nfsmw-save-file-any-blacklist/"><b>Save file for any Blacklist rank</b><small>What each rival asks for, which cars open, and how to move your own career there.</small></a>
+      <a class="tile" href="/guides/nfsmw-save-file-location/"><b>Save file location and load problems</b><small>Where the PC game keeps your career, and what to do when it doesn't see it.</small></a>
+      <a class="tile" href="/guides/nfsmw-browser-save-editor/"><b>Saves and cheats in the browser version</b><small>Edit a Most Wanted Revived backup, or bring your PC career to the browser.</small></a>
+      <a class="tile" href="/guides/nfsmw-pink-slips/"><b>Pink slips: which marker has the car</b><small>What hides behind the question marks, and how to try again.</small></a>
+      <a class="tile" href="/guides/nfsmw-unlock-all-cars-m3-gtr/"><b>All cars and the M3 GTR in career</b><small>Drive any car from #15 on, and why some stay locked.</small></a>
+      <a class="tile" href="/guides/nfsmw-junkman-parts/"><b>Junkman parts for every upgrade</b><small>Which rival gives which part, and how to fit all seven.</small></a>
+      <a class="tile" href="/guides/nfsmw-100-percent-save/"><b>100% save with your own profile</b><small>The whole Blacklist in one click, with Razor left for you.</small></a>
+      <a class="tile" href="/guides/nfsmw-money-and-bounty/"><b>Money and bounty</b><small>Set any amount, or earn it faster in the game.</small></a>
+    </div>
+
+    <div class="sister">
+      <div>
+        <h2>Playing Underground 2 too?</h2>
+        <p>Its saves need their own editor: cash, garage slots, Rachel's 350Z, Outrun Uniques and 100% career. <a href="/guides/need-for-speed-save-editors/">Which editor opens which save</a></p>
+      </div>
+      <a class="btn btn-primary" href="https://nfsu2.divon.eu/" target="_blank" rel="noopener">Open the NFSU2 save editor</a>
+    </div>
+
+    <h2 id="faq">Questions</h2>
+    <div class="faq">
+    <div class="qa">
+      <h3>Which cars can I add?</h3>
+      <p>All 38 regular cars, the 15 Blacklist rivals' cars with their own kits and vinyls, and special editions: Black Edition and bonus cars, Razor's Mustang, the Castrol Ford GT and the prologue M3 GTR. Police, traffic and Challenge Series vehicles are left out: the game has no garage data for them, so they break easily.</p>
+    </div>
+    <div class="qa">
+      <h3>What does "100% Career" do?</h3>
+      <p>It beats every rival from #15 Sonny to #2 Bull: their races, milestones and speed traps count as done, the rap sheet opens, and your bounty is raised to 10,000,000 so Razor can be called out. It also opens every shop part and Quick Race event and tops your cash up to $1,000,000. You race Razor yourself to get the ending and your BMW back.</p>
+    </div>
+    <div class="qa">
+      <h3>Why can't the editor mark Razor's race as won?</h3>
+      <p>The final race and the final pursuit start the ending. A save where they are marked done before the game played them gets stuck on the loading screen.</p>
+    </div>
+    <div class="qa">
+      <h3>What are Junkman parts here?</h3>
+      <p>Each performance upgrade of a career car (tires, brakes, suspension, transmission, engine, turbo, nitrous) can carry a Junkman part. Tick it per upgrade, or max a whole car in one click. Turbo and nitrous need the upgrade itself first, as in the game.</p>
+    </div>
+    <div class="qa">
+      <h3>How do I move a car to another save?</h3>
+      <p>Press Export .json on the car: it keeps the body kit, spoiler, rims, vinyl, paint, upgrades, Junkman parts and tuning. Open the other save and press Import .json, or drop the file on the page.</p>
+    </div>
+    <div class="qa">
+      <h3>How do I move my whole career to another profile?</h3>
+      <p>Press Export under Whole career as .json, open the other save (its prologue must be finished) and import the file. You choose what to take: progress, cash and bounty, cars. The top 5 pursuits and other rap sheet records stay with the old save.</p>
+    </div>
+    <div class="qa">
+      <h3>What does a Blacklist jump change?</h3>
+      <p>Everything the game gives you on the way there: the races, milestones and speed traps of beaten rivals count as done, their cars open in the garage, and the shop gets the parts of each rank. Your cash, bounty, cars and tuning stay as they are. Going back to a higher number resets the races from that rank on and takes nothing else away.</p>
+    </div>
+    <div class="qa">
+      <h3>Why is a car I added locked in the game?</h3>
+      <p>Most Wanted ties every model to a Blacklist rank, even if the car is already in your garage. A Supra opens after #13 Vic, a Ford GT after #4 JV. The editor shows the rival for each car. To drive one early, press Drive on it before you download: the current car works at any rank. Moving up the Blacklist opens the rest.</p>
+    </div>
+    <div class="qa">
+      <h3>Can I rename a profile?</h3>
+      <p>Yes, up to 7 letters or digits. In a .zip backup the folder and file are renamed for you. On PC put the downloaded file in a folder with the same new name, because the game needs the folder, the file and the name inside to match.</p>
+    </div>
+    <div class="qa">
+      <h3>Does it work with console saves or the 2012 game?</h3>
+      <p>No. It reads PC saves of the 2005 game, which is also what Most Wanted Revived uses. PS2, Xbox and GameCube saves are different files, and Most Wanted (2012) is a different game.</p>
+    </div>
+    </div>
+  </section>
+
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script defer src="js/app.js?v=2d45065f"></script>
+</body>
+</html>

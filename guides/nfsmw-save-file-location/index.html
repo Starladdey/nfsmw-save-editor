@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NFS Most Wanted 2005 Save File Location and Load Fixes</title>
+  <meta name="description" content="NFS Most Wanted (2005) saves are in Documents\NFS Most Wanted, one folder per profile. How to open it, install a save, and fix one that won't load." />
+  <link rel="canonical" href="https://nfsmw.divon.eu/guides/nfsmw-save-file-location/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#0f1012" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="NFS Most Wanted Save Editor" />
+  <meta property="og:url" content="https://nfsmw.divon.eu/guides/nfsmw-save-file-location/" />
+  <meta property="og:title" content="NFS Most Wanted 2005 Save File Location and Load Fixes" />
+  <meta property="og:description" content="NFS Most Wanted (2005) saves are in Documents\NFS Most Wanted, one folder per profile. How to open it, install a save, and fix one that won't load." />
+  <meta property="og:image" content="https://nfsmw.divon.eu/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css?v=8753cb2a" />
+  <link rel="stylesheet" href="/css/guide.css?v=269c50b6" />
+  <script>
+    try { const t = localStorage.getItem('nfsmw-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Article","headline":"NFS Most Wanted 2005 save file location","description":"NFS Most Wanted (2005) saves are in Documents\\NFS Most Wanted, one folder per profile. How to open it, install a save, and fix one that won't load.","inLanguage":"en","image":"https://nfsmw.divon.eu/assets/og-image.png","datePublished":"2026-12-16","dateModified":"2026-12-16","author":{"@type":"Organization","name":"divon.eu","url":"https://divon.eu/"},"publisher":{"@type":"Organization","name":"divon.eu","url":"https://divon.eu/"},"mainEntityOfPage":"https://nfsmw.divon.eu/guides/nfsmw-save-file-location/","about":{"@type":"VideoGame","name":"Need for Speed: Most Wanted","alternateName":["NFSMW","NFS Most Wanted 2005"],"datePublished":"2005"}}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Save editor","item":"https://nfsmw.divon.eu/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://nfsmw.divon.eu/guides/"},{"@type":"ListItem","position":3,"name":"Save file location and load problems","item":"https://nfsmw.divon.eu/guides/nfsmw-save-file-location/"}]}
+  </script>
+  <script defer src="https://e.divon.eu/s.js"></script>
+</head>
+<body>
+  <header class="g-top">
+    <a class="g-brand" href="/"><span class="brand-badge" aria-hidden="true">MW</span><span>NFS Most Wanted<br />Save Editor</span></a>
+    <nav aria-label="Site"><a class="pill" href="/guides/">Guides</a><a class="btn btn-primary" href="/">Open the editor</a></nav>
+  </header>
+  <main class="g-main">
+    <nav class="g-crumbs" aria-label="Breadcrumb"><a href="/">Save editor</a> / <a href="/guides/">Guides</a> / <span aria-current="page">Save file location and load problems</span></nav>
+    <h1>NFS Most Wanted 2005 save file location</h1>
+    <p class="g-lead">On PC, saves are in <code>Documents\NFS Most Wanted</code>. Each profile has its own folder, and the save inside has the same name as the folder and no extension.</p>
+    <p>For a profile called RACER the full path is:</p>
+    <p><code>%USERPROFILE%\Documents\NFS Most Wanted\RACER\RACER</code></p>
+
+    <h2>How to open the folder</h2>
+    <ol>
+      <li>Press <b>Win + R</b>.</li>
+      <li>Paste <code>%USERPROFILE%\Documents\NFS Most Wanted</code> and press Enter.</li>
+    </ol>
+    <p>If Windows says it can't find the folder, your Documents may have been moved to OneDrive or to another drive. Type <code>shell:Personal</code> in the same window instead: it opens the Documents folder Windows really uses, and <code>NFS Most Wanted</code> should be inside. If it isn't, start the game and create a profile, then look again.</p>
+
+    <h2>How to install or replace a save</h2>
+    <ol>
+      <li>Close the game. While it runs it keeps the career in memory and will save over your file.</li>
+      <li>Copy the whole <code>NFS Most Wanted</code> folder somewhere safe.</li>
+      <li>Put the new save in a folder with the same name as the file. A save called RACER goes to <code>NFS Most Wanted\RACER\RACER</code>.</li>
+      <li>Start the game and load the profile.</li>
+    </ol>
+    <p>Moving to a new computer works the same way: copy the profile folder to the same place there.</p>
+
+    <h2>The save doesn't show up or won't load</h2>
+    <h3>The names don't match</h3>
+    <p>This is the first thing to check. The folder, the file and the name stored inside the save all have to be the same. If you download a file twice, the browser calls it <code>RACER (1)</code>, so rename it back. Renaming only the folder to get a new profile name doesn't work either, because the old name is still inside the file. To rename a profile, open it in <a href="/">the editor</a>, type a new name and put the result in a folder with that name.</p>
+    <h3>The file was changed without fixing its checksums</h3>
+    <p>The game stores checksums in the save and compares them when it loads. Change one byte in a hex editor and the save counts as damaged. Open the file in the editor: the label at the top tells you if the checksums are right, and the copy you download has them recalculated. That can't bring back data that is really lost, for example when a file was cut short.</p>
+    <h3>It's a save from another version</h3>
+    <p>PC saves are exactly 63,596 bytes. PS2, Xbox and GameCube saves are different files, and so are the ones from Most Wanted (2012). Saves from a heavily modded game can be refused as well, since they are tied to that game's car list.</p>
+
+    <h2>The game doesn't save your progress</h2>
+    <ul>
+      <li><b>Windows blocks it.</b> Controlled folder access stops unknown programs from writing to Documents. Look in Windows Security, Virus &amp; threat protection, Ransomware protection, and allow the game's <code>speed.exe</code> there. You don't have to turn the protection off.</li>
+      <li><b>"Unable to load" with your profile name.</b> PCGamingWiki links this error to missing administrator rights. Try running the game as administrator, or move it out of Program Files.</li>
+      <li><b>Autosave is off.</b> Turn it on in Options, Gameplay, or save by hand in a safehouse.</li>
+    </ul>
+
+    <h2>Playing in the browser?</h2>
+    <p>Then there is no folder in Documents: the saves live in the browser. In Most Wanted Revived you download them as a .zip, see <a href="/guides/nfsmw-browser-save-editor/">saves in the browser version</a>.</p>
+
+    <h2>What you can do with the file</h2>
+    <p>Once you have found it, you can change cash, bounty, cars, parts and <a href="/guides/nfsmw-save-file-any-blacklist/">your Blacklist rank</a>. The file is edited on your computer and is not uploaded.</p>
+    <a class="btn btn-primary g-cta" href="/">Open the save editor</a>
+    <h2>More guides</h2>
+    <ul class="g-list">
+      <li><a href="/guides/nfsmw-browser-save-editor/"><b>Saves and cheats in the browser version</b><span>Most Wanted Revived: back up the career, edit it, restore it, and move a PC save in.</span></a></li>
+      <li><a href="/guides/nfsmw-pink-slips/"><b>Pink slips: which marker has the car</b><span>What hides behind the question marks for every rival, and how to try again if you miss the car.</span></a></li>
+      <li><a href="/guides/nfsmw-unlock-all-cars-m3-gtr/"><b>All cars and the M3 GTR in career</b><span>Put any car in the career garage, the BMW M3 GTR included, and why some cars stay locked.</span></a></li>
+      <li><a href="/guides/nfsmw-junkman-parts/"><b>Junkman parts for every upgrade</b><span>Which rival gives which part, what the Burger King Challenge unlocks, and how to fit all of them.</span></a></li>
+    </ul>
+  </main>
+  <footer class="foot">
+    <p>Created by <a href="https://github.com/Starladdey" target="_blank" rel="noopener">Starladdey (cybergod_)</a>. Fan project, not affiliated with Electronic Arts. Need for Speed is a trademark of Electronic Arts.</p>
+    <nav class="foot-links" aria-label="Links"><a class="pill" href="/">Editor</a><a class="pill" href="/guides/">Guides</a><a class="pill amber" href="/#feedback">Ideas? Write to me</a>
+    <a class="pill divon-pill" href="https://divon.eu/" target="_blank" rel="noopener">
+      <svg viewBox="-71.5 -116.5 143 216" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M38.5 -100A16.5 16.5 0 0 1 71.5 -100V83A16.5 16.5 0 0 1 38.5 83V81.915A14 14 0 0 0 20.488 68.502A71.5 71.5 0 1 1 20.488 -68.502A14 14 0 0 0 38.5 -81.915ZM-38.5 0A38.5 38.5 0 1 0 38.5 0A38.5 38.5 0 1 0 -38.5 0Z"/></svg>
+      divon.eu
+    </a></nav>
+  </footer>
+</body>
+</html>

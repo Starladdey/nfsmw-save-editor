@@ -1,0 +1,23 @@
+# NFS Most Wanted Save Editor
+
+> Free online save editor for Need for Speed: Most Wanted (2005). It reads PC saves (version 1.3, 63,596 bytes) and .zip backups from Most Wanted Revived, the browser version. Files are edited in the browser and are not uploaded.
+
+What it can do: move a career to any Blacklist rank from #15 to #1, meet a rival's requirements, set cash and bounty, open all shop parts and Quick Race events, add 77 cars (regular, Blacklist rivals, special editions), fit upgrades and Junkman parts, change body kits, rims, paint, vinyls and tuning, clear impound strikes, rename the profile, move a car or a whole career between saves as .json. Checksums are recalculated on download.
+
+What it can't do: mark the final Razor race as won (such a save hangs), complete the Challenge Series, add police or traffic cars, open PS2, Xbox or GameCube saves, or saves of Most Wanted (2012) and Most Wanted Online (web.nfsmwo.com).
+
+## Editor
+
+- [NFS Most Wanted Save Editor](https://nfsmw.divon.eu/): open a save or a .zip, edit, download
+
+## Guides
+
+- [Save file for any Blacklist rank](https://nfsmw.divon.eu/guides/nfsmw-save-file-any-blacklist/): Move your own career to #10, #5 or Razor, with what each rival asks for and which cars open.
+- [Save file location and load problems](https://nfsmw.divon.eu/guides/nfsmw-save-file-location/): Where the PC game keeps your career, how to swap a save, and why the game doesn't see it.
+- [Saves and cheats in the browser version](https://nfsmw.divon.eu/guides/nfsmw-browser-save-editor/): Most Wanted Revived: back up the career, edit it, restore it, and move a PC save in.
+- [Pink slips: which marker has the car](https://nfsmw.divon.eu/guides/nfsmw-pink-slips/): What hides behind the question marks for every rival, and how to try again if you miss the car.
+- [All cars and the M3 GTR in career](https://nfsmw.divon.eu/guides/nfsmw-unlock-all-cars-m3-gtr/): Put any car in the career garage, the BMW M3 GTR included, and why some cars stay locked.
+- [Junkman parts for every upgrade](https://nfsmw.divon.eu/guides/nfsmw-junkman-parts/): Which rival gives which part, what the Burger King Challenge unlocks, and how to fit all of them.
+- [100% save with your own profile](https://nfsmw.divon.eu/guides/nfsmw-100-percent-save/): Finish the whole Blacklist in one click, with only Razor left, and what real 100% still needs.
+- [Money and bounty](https://nfsmw.divon.eu/guides/nfsmw-money-and-bounty/): Set any amount in your save, or earn it faster in the game: cash markers and the bus terminal.
+- [Underground 2 or Most Wanted save?](https://nfsmw.divon.eu/guides/need-for-speed-save-editors/): Which save editor opens which file, how to tell the two games apart, and what can't be moved between them.
