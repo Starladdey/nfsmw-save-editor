@@ -3,6 +3,7 @@
 Free save editor for **Need for Speed: Most Wanted (2005)** that runs in your browser. It opens PC career saves and `.zip` backups from [Most Wanted Revived](https://nfsrevived.com/mw). Your save is read and written on your own computer and is never uploaded.
 
 - **Open the editor:** [nfsmw.divon.eu](https://nfsmw.divon.eu/)
+- **Windows program and offline copy:** [latest release](https://github.com/Starladdey/nfsmw-save-editor/releases/latest)
 - **Guides:** [nfsmw.divon.eu/guides/](https://nfsmw.divon.eu/guides/)
 
 ![NFS Most Wanted Save Editor with a career save open](assets/web.png)
@@ -58,7 +59,11 @@ For saves of Need for Speed: Underground 2 there is a separate editor: [nfsu2.di
 PS2, Xbox and GameCube saves, Most Wanted (2012), and Challenge Series progress. Police and traffic cars can't be added: the game has no garage data for them.
 
 ## Install or Use Offline
-Open [nfsmw.divon.eu](https://nfsmw.divon.eu/) in Chrome or Edge and press the install icon in the address bar, on a phone choose Install or Add to Home Screen. After the first visit it also works without internet.
+From the [latest release](https://github.com/Starladdey/nfsmw-save-editor/releases/latest):
+- **`.exe`** for Windows 10 and 11, no installation. It lists the saves of the installed game, saves straight into the game folder and keeps the replaced file in `Documents\NFS Most Wanted Backups`. It is not signed, so Windows may ask before the first start: More info, Run anyway.
+- **`.zip`**: unpack it and open `index.html` in a browser.
+
+Or install the website as an app. Open [nfsmw.divon.eu](https://nfsmw.divon.eu/) in Chrome or Edge and press the install icon in the address bar, on a phone choose Install or Add to Home Screen. After the first visit it also works without internet.
 
 ## Running Locally
 Clone this repository and serve the folder with any static server, for example `python -m http.server 8000`, then open `http://localhost:8000`. `index.html` also opens straight from disk, but the demo save and the links to the guides need a server.

@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=6b9b8285" />
+  <link rel="stylesheet" href="css/style.css?v=9b80fea7" />
   <script>
     try { const t = localStorage.getItem('nfsmw-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -65,6 +65,7 @@
         </div>
       </div>
       <div class="brand-links">
+        <a class="pill green" id="updateLink" href="#" target="_blank" rel="noopener" hidden></a>
         <a class="pill blue" href="https://nfsmw.divon.eu/" title="The online version of this editor"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" /><path d="M1.8 8h12.4M8 1.8c4 4 4 8.4 0 12.4M8 1.8c-4 4-4 8.4 0 12.4" /></svg>nfsmw.divon.eu</a>
         <a class="pill violet" href="https://github.com/Starladdey/nfsmw-save-editor" target="_blank" rel="noopener" title="Source code on GitHub"><svg class="ico solid" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>GitHub</a>
         <a class="pill amber" href="mailto:info@divon.eu?subject=NFSMW%20save%20editor" data-feedback title="Missing a feature or found a bug? Write to the author"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 11.5C4 10.5 3.5 9 3.5 7a4.5 4.5 0 0 1 9 0c0 2-.5 3.5-2 4.5zM6 14.2h4" /></svg>Ideas?</a>
@@ -81,6 +82,7 @@
         </span>
       </label>
       <select id="profileSelect" hidden aria-label="Profile in this backup"></select>
+      <select id="gameSelect" hidden aria-label="Open a save of the installed game"></select>
     </div>
 
     <div class="topbar-status">
@@ -202,6 +204,7 @@
     </div>
 
     <div class="empty-veil" id="emptyVeil"><span class="up-arrow" aria-hidden="true">&uarr;</span>Drop a save above, or <button type="button" id="demoBtn2">try the demo</button>. New here? <a href="#guide">How to use it</a>
+      <div class="game-saves" id="gameSaves" hidden></div>
       <a class="veil-sister" href="https://nfsu2.divon.eu/" target="_blank" rel="noopener"><i class="brand-badge u2" aria-hidden="true">U2</i><span>Playing NFS Underground 2? <b>Try our U2 save editor</b></span></a>
     </div>
   </main>
@@ -368,6 +371,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script defer src="js/app.js?v=d6da3ee6"></script>
+  <script defer src="js/app.js?v=14924537"></script>
 </body>
 </html>
