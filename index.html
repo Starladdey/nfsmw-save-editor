@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=9b80fea7" />
+  <link rel="stylesheet" href="css/style.css?v=4539a84e" />
   <script>
     try { const t = localStorage.getItem('nfsmw-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -105,57 +105,6 @@
   </header>
 
   <main class="dashboard-grid" id="board" data-empty="true">
-    <div class="panel-col col-list">
-      <section class="sheet" aria-labelledby="blTitle">
-        <div class="sheet-head"><div class="named"><button type="button" class="tip" data-track="Hint: Blacklist" aria-label="What is this?" data-tip="Click a rival to move your career to that rank. Everyone below counts as beaten: races, milestones, cars and shop parts. &quot;Meet requirements&quot; lets you call out the current rival right away, &quot;Skip&quot; moves you past them."></button><h2 id="blTitle">Blacklist</h2></div><span>Pick a name <br>to jump there</span></div>
-        <p class="sheet-wait" id="blWait" hidden>Finish the prologue in the game and save, then the Blacklist opens here.</p>
-        <ol class="ladder" id="ladder" aria-label="Blacklist ranks"></ol>
-      </section>
-
-      <section class="card flex-fill" aria-labelledby="packTitle">
-        <div class="card-header"><div class="named"><button type="button" class="tip" data-track="Hint: Ready-made packs" aria-label="What is this?" data-tip="Click a pack to apply it. Open shop: every part and at least $1M. Maxed garage: top upgrades and Junkman parts on all your cars. Clean record: no strikes, impound or unpaid fines. Quick Race: every event open. Your Blacklist rank stays the same."></button><h2 id="packTitle">Ready-made packs</h2></div><span class="mode-pill green">Keeps story</span></div>
-        <div class="card-body spread">
-          <div class="tile-grid" id="packList"></div>
-          <button type="button" class="btn btn-amber-outline btn-block" data-act="allpacks">Apply all four</button>
-        </div>
-      </section>
-    </div>
-
-    <section class="finish" aria-labelledby="finishTitle">
-      <div class="named"><button type="button" class="tip" data-track="Hint: Finish the career" aria-label="What is this?" data-tip="Beats rivals #15 to #2, meets the requirements for Razor, opens the whole shop and Quick Race, and gives you at least $1M. Your cars stay as they are. The last race is left to you, because a save with it marked as won hangs on loading."></button><h2 id="finishTitle">Finish the career</h2></div>
-      <p>Beats #15 to #2 and opens every part and car. The final race with Razor is yours.</p>
-      <button type="button" class="btn" data-act="razor">Apply 100% Career</button>
-    </section>
-
-    <div class="panel-col col-center">
-      <section class="card full-height" aria-labelledby="garageTitle">
-        <div class="card-header garage-header">
-          <div><div class="named"><button type="button" class="tip" data-track="Hint: Career garage" aria-label="What is this?" data-tip="Your career cars. Open one to change its upgrades, look, tuning and police record. Export .json saves a car as a file, Import .json adds such a car to this garage."></button><h2 id="garageTitle">Career garage</h2></div><span class="subtitle">Upgrades, looks, tuning and police record of every car</span></div>
-          <div class="header-actions">
-            <span class="mode-pill amber" id="garageCount"></span>
-            <button type="button" class="btn btn-primary btn-sm" id="addCarBtn">Add a car</button>
-            <button type="button" class="btn btn-secondary btn-sm" id="importCarBtn">Import .json</button>
-            <input type="file" id="carJsonInput" accept=".json,application/json" hidden />
-          </div>
-        </div>
-        <div class="garage-scroll">
-          <p class="note warn-note" id="garageWarn" hidden></p>
-          <div class="car-list" id="carList"></div>
-          <section class="ready" aria-labelledby="readyTitle">
-            <div class="ready-head"><div class="named"><button type="button" class="tip" data-track="Hint: Get in and drive" aria-label="What is this?" data-tip="Adds the car to your garage with top upgrades and Junkman parts and makes it your current car. The game lets you drive the current car even if its model is still locked."></button><h3 id="readyTitle">Get in and drive</h3></div><span class="note">One click: the car, top upgrades, Junkman and you behind the wheel. Works at any rank.</span></div>
-            <div class="tile-grid four" id="readyList"></div>
-          </section>
-          <details class="fold" id="racePanel">
-            <summary><button type="button" class="tip" data-track="Hint: Single races and challenges" aria-label="What is this?" data-tip="Mark single races, milestones and speed traps as done, one by one, for any rank you have reached."></button><span>Single races and challenges</span><small id="raceSummary"></small></summary>
-            <div class="fold-body">
-              <label class="field rank-pick"><span>Blacklist rank</span><select id="rankPick"></select></label>
-              <div id="raceList"></div>
-            </div>
-          </details>
-        </div>
-      </section>
-    </div>
-
     <div class="panel-col col-profile">
       <section class="card" aria-labelledby="careerTitle">
         <div class="card-header"><div class="named"><button type="button" class="tip" data-track="Hint: Profile and bank" aria-label="What is this?" data-tip="Your name in the game, cash and total bounty. Every Blacklist rival asks for a certain bounty, Razor for 10 million."></button><h2 id="careerTitle">Profile and bank</h2></div></div>
@@ -202,6 +151,57 @@
         </div>
       </section>
     </div>
+
+    <div class="panel-col col-center">
+      <section class="card full-height" aria-labelledby="garageTitle">
+        <div class="card-header garage-header">
+          <div><div class="named"><button type="button" class="tip" data-track="Hint: Career garage" aria-label="What is this?" data-tip="Your career cars. Open one to change its upgrades, look, tuning and police record. Export .json saves a car as a file, Import .json adds such a car to this garage."></button><h2 id="garageTitle">Career garage</h2></div><span class="subtitle">Upgrades, looks, tuning and police record of every car</span></div>
+          <div class="header-actions">
+            <span class="mode-pill amber" id="garageCount"></span>
+            <button type="button" class="btn btn-primary btn-sm" id="addCarBtn">Add a car</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="importCarBtn">Import .json</button>
+            <input type="file" id="carJsonInput" accept=".json,application/json" hidden />
+          </div>
+        </div>
+        <div class="garage-scroll">
+          <p class="note warn-note" id="garageWarn" hidden></p>
+          <div class="car-list" id="carList"></div>
+          <section class="ready" aria-labelledby="readyTitle">
+            <div class="ready-head"><div class="named"><button type="button" class="tip" data-track="Hint: Get in and drive" aria-label="What is this?" data-tip="Adds the car to your garage with top upgrades and Junkman parts and makes it your current car. The game lets you drive the current car even if its model is still locked."></button><h3 id="readyTitle">Get in and drive</h3></div><span class="note">One click: the car, top upgrades, Junkman and you behind the wheel. Works at any rank.</span></div>
+            <div class="tile-grid four" id="readyList"></div>
+          </section>
+          <details class="fold" id="racePanel">
+            <summary><button type="button" class="tip" data-track="Hint: Single races and challenges" aria-label="What is this?" data-tip="Mark single races, milestones and speed traps as done, one by one, for any rank you have reached."></button><span>Single races and challenges</span><small id="raceSummary"></small></summary>
+            <div class="fold-body">
+              <label class="field rank-pick"><span>Blacklist rank</span><select id="rankPick"></select></label>
+              <div id="raceList"></div>
+            </div>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <div class="panel-col col-list">
+      <section class="sheet" aria-labelledby="blTitle">
+        <div class="sheet-head"><div class="named"><button type="button" class="tip" data-track="Hint: Blacklist" aria-label="What is this?" data-tip="Click a rival to move your career to that rank. Everyone below counts as beaten: races, milestones, cars and shop parts. &quot;Meet requirements&quot; lets you call out the current rival right away, &quot;Skip&quot; moves you past them."></button><h2 id="blTitle">Blacklist</h2></div><span>Pick a name <br>to jump there</span></div>
+        <p class="sheet-wait" id="blWait" hidden>Finish the prologue in the game and save, then the Blacklist opens here.</p>
+        <ol class="ladder" id="ladder" aria-label="Blacklist ranks"></ol>
+      </section>
+
+      <section class="card flex-fill" aria-labelledby="packTitle">
+        <div class="card-header"><div class="named"><button type="button" class="tip" data-track="Hint: Ready-made packs" aria-label="What is this?" data-tip="Click a pack to apply it. Open shop: every part and at least $1M. Maxed garage: top upgrades and Junkman parts on all your cars. Clean record: no strikes, impound or unpaid fines. Quick Race: every event open. Your Blacklist rank stays the same."></button><h2 id="packTitle">Ready-made packs</h2></div><span class="mode-pill green">Keeps story</span></div>
+        <div class="card-body spread">
+          <div class="tile-grid" id="packList"></div>
+          <button type="button" class="btn btn-amber-outline btn-block" data-act="allpacks">Apply all four</button>
+        </div>
+      </section>
+    </div>
+
+    <section class="finish" aria-labelledby="finishTitle">
+      <div class="named"><button type="button" class="tip" data-track="Hint: Finish the career" aria-label="What is this?" data-tip="Beats rivals #15 to #2, meets the requirements for Razor, opens the whole shop and Quick Race, and gives you at least $1M. Your cars stay as they are. The last race is left to you, because a save with it marked as won hangs on loading."></button><h2 id="finishTitle">Finish the career</h2></div>
+      <p>Beats #15 to #2 and opens every part and car. The final race with Razor is yours.</p>
+      <button type="button" class="btn" data-act="razor">Apply 100% Career</button>
+    </section>
 
     <div class="empty-veil" id="emptyVeil"><span class="up-arrow" aria-hidden="true">&uarr;</span>Drop a save above, or <button type="button" id="demoBtn2">try the demo</button>. New here? <a href="#guide">How to use it</a>
       <div class="game-saves" id="gameSaves" hidden></div>
