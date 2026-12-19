@@ -1,6 +1,6 @@
 // Offline copy of the site. Online the network always wins, the copy is only for when there is none.
-const CACHE = 'nfsmw-c3df4cc4';
-const FILES = ["/assets/demo/DEMO","/assets/favicon-96.png","/assets/favicon.svg","/assets/guides/add-a-car.webp","/assets/guides/blacklist-rank-10.webp","/assets/guides/download-changes.webp","/assets/guides/junkman-parts.webp","/assets/icon-192.png","/assets/icon-512.png","/assets/icon-maskable-512.png","/css/guide.css?v=269c50b6","/css/style.css?v=4539a84e","/guides/","/guides/need-for-speed-save-editors/","/guides/nfsmw-100-percent-save/","/guides/nfsmw-browser-save-editor/","/guides/nfsmw-junkman-parts/","/guides/nfsmw-money-and-bounty/","/guides/nfsmw-pink-slips/","/guides/nfsmw-save-file-any-blacklist/","/guides/nfsmw-save-file-location/","/guides/nfsmw-unlock-all-cars-m3-gtr/","/","/js/app.js?v=14924537","/manifest.webmanifest"];
+const CACHE = 'nfsmw-12019217';
+const FILES = ["/assets/carbon.webp","/assets/demo/DEMO","/assets/favicon-96.png","/assets/favicon.svg","/assets/guides/add-a-car.webp","/assets/guides/blacklist-rank-10.webp","/assets/guides/download-changes.webp","/assets/guides/junkman-parts.webp","/assets/icon-192.png","/assets/icon-512.png","/assets/icon-maskable-512.png","/css/guide.css?v=269c50b6","/css/style.css?v=f6cb738c","/guides/","/guides/need-for-speed-save-editors/","/guides/nfsmw-100-percent-save/","/guides/nfsmw-browser-save-editor/","/guides/nfsmw-junkman-parts/","/guides/nfsmw-money-and-bounty/","/guides/nfsmw-pink-slips/","/guides/nfsmw-save-file-any-blacklist/","/guides/nfsmw-save-file-location/","/guides/nfsmw-unlock-all-cars-m3-gtr/","/","/js/app.js?v=544be70f","/manifest.webmanifest"];
 const FONTS = 'nfsmw-fonts';
 
 self.addEventListener('install', (e) => {

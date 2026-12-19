@@ -20,4 +20,4 @@ What it can't do: mark the final Razor race as won (such a save hangs), complete
 - [Junkman parts for every upgrade](https://nfsmw.divon.eu/guides/nfsmw-junkman-parts/): Which rival gives which part, what the Burger King Challenge unlocks, and how to fit all of them.
 - [100% save with your own profile](https://nfsmw.divon.eu/guides/nfsmw-100-percent-save/): Finish the whole Blacklist in one click, with only Razor left, and what real 100% still needs.
 - [Money and bounty](https://nfsmw.divon.eu/guides/nfsmw-money-and-bounty/): Set any amount in your save, or earn it faster in the game: cash markers and the bus terminal.
-- [Underground 2 or Most Wanted save?](https://nfsmw.divon.eu/guides/need-for-speed-save-editors/): Which save editor opens which file, how to tell the two games apart, and what can't be moved between them.
+- [Underground 2, Most Wanted or Carbon save?](https://nfsmw.divon.eu/guides/need-for-speed-save-editors/): Which save editor opens which file, how to tell the three games apart, and what can't be moved between them.

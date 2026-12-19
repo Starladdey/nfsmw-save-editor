@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=4539a84e" />
+  <link rel="stylesheet" href="css/style.css?v=f6cb738c" />
   <script>
     try { const t = localStorage.getItem('nfsmw-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -56,6 +56,7 @@
           <summary aria-label="Choose a game" title="Choose a game" data-track="Choose a game"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6l4.5 4.5L12.5 6" /></svg><span class="brand-badge" aria-hidden="true">MW</span></summary>
           <div class="games-menu">
             <span class="game" aria-current="page"><i class="brand-badge" aria-hidden="true">MW</i><span><b>Most Wanted</b><small>You are here</small></span></span>
+            <a class="game" href="https://nfsc.divon.eu/"><i class="brand-badge nfsc" aria-hidden="true"><img src="/assets/carbon.webp" width="46" height="46" alt="" /></i><span><b>Carbon</b><small>Open the NFSC save editor</small></span></a>
             <a class="game" href="https://nfsu2.divon.eu/"><i class="brand-badge u2" aria-hidden="true">U2</i><span><b>Underground 2</b><small>Open the NFSU2 save editor</small></span></a>
           </div>
         </details>
@@ -203,10 +204,17 @@
       <button type="button" class="btn" data-act="razor">Apply 100% Career</button>
     </section>
 
-    <div class="empty-veil" id="emptyVeil"><span class="up-arrow" aria-hidden="true">&uarr;</span>Drop a save above, or <button type="button" id="demoBtn2">try the demo</button>. New here? <a href="#guide">How to use it</a>
+    <section class="empty-veil" id="emptyVeil" aria-labelledby="startTitle">
+      <h2 id="startTitle">Open your Most Wanted save</h2>
+      <p>Drop the file anywhere on this page. It is in <b>Documents\NFS Most Wanted</b>, inside your profile folder. A .zip from Most Wanted Revived works too.</p>
+      <div class="veil-btns"><button type="button" class="btn btn-primary" id="pickFile">Choose a file</button><button type="button" class="btn btn-amber-outline" id="demoBtn2">Try the demo</button></div>
       <div class="game-saves" id="gameSaves" hidden></div>
-      <a class="veil-sister" href="https://nfsu2.divon.eu/" target="_blank" rel="noopener"><i class="brand-badge u2" aria-hidden="true">U2</i><span>Playing NFS Underground 2? <b>Try our U2 save editor</b></span></a>
-    </div>
+      <a class="veil-help" href="#guide">New here? How to use it</a>
+      <div class="veil-sisters"><span>Other editors</span>
+        <a class="veil-sister" href="https://nfsc.divon.eu/" target="_blank" rel="noopener"><i class="brand-badge nfsc" aria-hidden="true"><img src="/assets/carbon.webp" width="46" height="46" alt="" /></i><b>Carbon</b></a>
+        <a class="veil-sister" href="https://nfsu2.divon.eu/" target="_blank" rel="noopener"><i class="brand-badge u2" aria-hidden="true">U2</i><b>Underground 2</b></a>
+      </div>
+    </section>
   </main>
 
   <footer class="bar">
@@ -311,14 +319,6 @@
       <a class="tile" href="/guides/nfsmw-money-and-bounty/"><b>Money and bounty</b><small>Set any amount, or earn it faster in the game.</small></a>
     </div>
 
-    <div class="sister">
-      <div>
-        <h2>Playing Underground 2 too?</h2>
-        <p>Its saves need their own editor: cash, garage slots, Rachel's 350Z, Outrun Uniques and 100% career. <a href="/guides/need-for-speed-save-editors/">Which editor opens which save</a></p>
-      </div>
-      <a class="btn btn-primary" href="https://nfsu2.divon.eu/" target="_blank" rel="noopener">Open the NFSU2 save editor</a>
-    </div>
-
     <h2 id="faq">Questions</h2>
     <div class="faq">
     <div class="qa">
@@ -366,11 +366,18 @@
       <p>No. It reads PC saves of the 2005 game, which is also what Most Wanted Revived uses. PS2, Xbox and GameCube saves are different files, and Most Wanted (2012) is a different game.</p>
     </div>
     </div>
+
+    <h2>Save editors for other NFS games</h2>
+    <div class="sisters">
+      <a class="tile" href="https://nfsc.divon.eu/" target="_blank" rel="noopener"><i class="brand-badge nfsc" aria-hidden="true"><img src="/assets/carbon.webp" width="46" height="46" alt="" /></i><span><b>NFS Carbon</b><small>Cash, career garage, police records and the whole shop.</small></span></a>
+      <a class="tile" href="https://nfsu2.divon.eu/" target="_blank" rel="noopener"><i class="brand-badge u2" aria-hidden="true">U2</i><span><b>NFS Underground 2</b><small>Cash, garage slots, unique cars and 100% career.</small></span></a>
+    </div>
+    <p class="sisters-note">Not sure which game a file is from? <a href="/guides/need-for-speed-save-editors/">How to tell Underground 2, Most Wanted and Carbon saves apart</a></p>
   </section>
 
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script defer src="js/app.js?v=14924537"></script>
+  <script defer src="js/app.js?v=544be70f"></script>
 </body>
 </html>

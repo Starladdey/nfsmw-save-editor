@@ -50,10 +50,11 @@ Keep a copy of the original save, or tick **Auto .bak** in the top bar.
 - [Junkman parts for every upgrade](https://nfsmw.divon.eu/guides/nfsmw-junkman-parts/)
 - [100% save with your own profile](https://nfsmw.divon.eu/guides/nfsmw-100-percent-save/)
 - [Money and bounty](https://nfsmw.divon.eu/guides/nfsmw-money-and-bounty/)
-- [Underground 2 or Most Wanted save?](https://nfsmw.divon.eu/guides/need-for-speed-save-editors/)
+- [Underground 2, Most Wanted or Carbon save?](https://nfsmw.divon.eu/guides/need-for-speed-save-editors/)
 
-## Underground 2
-For saves of Need for Speed: Underground 2 there is a separate editor: [nfsu2.divon.eu](https://nfsu2.divon.eu/) ([repository](https://github.com/Starladdey/nfsu2-save-editor)).
+## Other Games
+- Carbon: [nfsc.divon.eu](https://nfsc.divon.eu/) ([repository](https://github.com/Starladdey/nfsc-save-editor))
+- Underground 2: [nfsu2.divon.eu](https://nfsu2.divon.eu/) ([repository](https://github.com/Starladdey/nfsu2-save-editor))
 
 ## Not Supported
 PS2, Xbox and GameCube saves, Most Wanted (2012), and Challenge Series progress. Police and traffic cars can't be added: the game has no garage data for them.
